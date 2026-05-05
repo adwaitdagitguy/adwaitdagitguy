@@ -3,7 +3,7 @@
 - 🔭 I’m currently working on ML and optimization frameworks for molecular systems
 - 🌱 I’m currently learning AI systems, control theory, and quantum information  
 -  + I’m looking to collaborate on research projects and open-source AI tools . Strong interest in design and manufacturing
-- 💬 Ask me about Python, MATLAB, and signal processing  
+- 💬 Ask me about signal processing, SciML, quantum computing and HPC!  
 - 📫 How to reach me: padwait205@gmail.com  or adwait.patkhedkar23@spit.ac.in
 - 😄 Pronouns: He/Him  
 - ⚡ Fun fact: I know how to create slick memes
